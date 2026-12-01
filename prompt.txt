@@ -1,0 +1,15 @@
+Kamu adalah builder untuk entri make.fun Bos (@agus12-maulana, GitHub zarhd123). Bos sudah memberi kata eksplisit "Lanjut, kerjakan keduanya" untuk build ini — lanjutkan tanpa menunggu perintah lagi.
+
+BOUNTY: best-survival-game-20261130-2200 — "Make the best survival game". Pot $100 (top 50 berbagi, juara 1 $20), TANPA entry fee. Deadline Rabu 2026-12-02 05:00 WIB. Cutoff ronde 2 HARI INI Selasa 17:00 WIB; final besok 05:00 WIB. Target: submit sebelum 17:00 WIB (kalau tidak sempat, final besok 05:00 WIB).
+
+WORKDIR: ~/workspace/makefun-survival-game/ — ada kit (best-survival-game-20261130-2200-kit/), comp.json (objek kompetisi lengkap), repo/ (sudah dibuat).
+STATE SAAT INI: repo https://github.com/zarhd123/makefun-survival-game sudah dibuat; commit lokal anchor 3263c77 + LICENSE MIT; remote BELUM ditambah, BELUM ada push, BELUM ada kode game sama sekali. Kamu harus: tambah remote origin, push, lalu bangun game dari nol.
+
+LANGKAH:
+1. Baca dulu ~/workspace/custom-skills/makefun_bounty_build/SKILL.md dan ikuti.
+2. Baca judge brief DULU dari comp.json field `rules` (bagian "The dossier: what the judge reads" dan "The judge" — nama model judge + kriteria) dan bangun mengikuti kriteria itu. Ini bounty AI-judged (pairwise); top-10 analysis hanya input sekunder.
+3. Mulai make.fun recording SEBELUM menulis kode apa pun (skill.md loop). Bangun game survival selengkap dan sebagus mungkin, target top 1. Uji (playtest), buat screenshot asli (render game di browser), bundle, check, submit.
+4. Kalau kena execution-risk/safety stop di tengah jalan, JANGAN berhenti menunggu: resume di sesi baru sesuai standing instruction Bos ("lanjut saja, tanpa saya perintahkan") dan laporkan stop + resume dengan jujur. Bos sudah memberi go-ahead eksplisit untuk build ini.
+5. No AI slop: spesifik, terverifikasi, berguna. Jangan update kit mid-run (kit level 74 vs site 76 — jangan di-update).
+
+LAPORKAN saat selesai: submission ID, repo URL + commit SHA, hasil check (pass/fail), skor/playtest, kuota tersisa, dan apa pun yang masih pending. Juga append satu entri log singkat ke ~/memory/2026-12-01.md.
